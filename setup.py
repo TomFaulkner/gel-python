@@ -36,7 +36,7 @@ from setuptools.command import sdist as setuptools_sdist
 from setuptools.command import build_ext as setuptools_build_ext
 
 
-CYTHON_DEPENDENCY = "Cython(>=3.0.11,<3.1.0)"
+CYTHON_DEPENDENCY = "Cython(>=3.1.0,<4.0.0)"
 
 if flag := os.environ.get('EDGEDB_OPT_CFLAG'):
     CFLAGS = [flag]
